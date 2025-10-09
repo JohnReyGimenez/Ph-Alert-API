@@ -1,7 +1,6 @@
 # Ph-Alert-API
 
-An open-source Ruby on Rails API that provides **real-time disaster and emergency alerts** across the Philippines.  
-It aims to make typhoon, flood, earthquake, and other hazard data more **accessible for developers**, **community responders**, and **citizens**.
+An open-source Ruby on Rails API that provides **real-time disaster and emergency alerts** across the Philippines. Aiming to make typhoon, flood, earthquake, and other hazard data more **accessible for developers**, **community responders**, and **citizens**.
 
 ---
 
@@ -42,7 +41,7 @@ Developers, local government units, and community projects can integrate it into
 
 ## Tech Stack
 
-- **Ruby on Rails 8+ (API-only)**
+- **Ruby on Rails 8+**
 - **PostgreSQL** 
 - **Redis + Sidekiq** (planned)
 - **ActiveModel Serializers** 
