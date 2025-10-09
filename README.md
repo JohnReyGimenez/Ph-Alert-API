@@ -41,7 +41,7 @@ Developers, local government units, and community projects can integrate it into
 
 ## Tech Stack
 
-- **Ruby on Rails 8+**
+- **Ruby on Rails 8.0.3****
 - **PostgreSQL** 
 - **Redis + Sidekiq** (planned)
 - **ActiveModel Serializers** 
