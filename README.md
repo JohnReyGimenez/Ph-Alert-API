@@ -28,7 +28,7 @@ Developers, local government units, and community projects can integrate it into
 
 ---
 
-## 🧩 API Endpoints (Planned)
+## API Endpoints (Planned)
 
 | Endpoint | Method | Description |
 |-----------|---------|-------------|
@@ -40,7 +40,7 @@ Developers, local government units, and community projects can integrate it into
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Ruby on Rails 8+ (API-only)**
 - **PostgreSQL** 
