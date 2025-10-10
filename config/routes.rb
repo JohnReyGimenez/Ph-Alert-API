@@ -1,4 +1,5 @@
 Rails.application.routes.draw do
+  get "earthquakes/index"
   resources :regions, only: [ :index, :show, :create, :update, :destroy ]
   resources :events, only: [ :index, :show, :create, :update, :destroy ]
   resources :alerts, only: [ :index, :show, :create, :update, :destroy ]
