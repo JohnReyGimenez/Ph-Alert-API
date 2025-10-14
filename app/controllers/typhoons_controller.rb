@@ -1,0 +1,2 @@
+class TyphoonsController < ApplicationController
+end

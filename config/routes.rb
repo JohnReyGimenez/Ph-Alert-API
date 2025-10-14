@@ -1,4 +1,5 @@
 Rails.application.routes.draw do
+  resources :typhoons
   resources :regions, only: [ :index, :show, :create, :update, :destroy ]
   resources :events, only: [ :index, :show, :create, :update, :destroy ]
   resources :alerts, only: [ :index, :show, :create, :update, :destroy ]
